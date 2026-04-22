@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Book an Interview</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <main class="container">
+    <div class="topbar">
+      <a class="link" href="index.html">← Home</a>
+      <div class="spacer"></div>
+      <button id="clearBookingsBtn" class="btn subtle">Clear all bookings</button>
+    </div>
+
+    <h1>Book an Interview</h1>
+    <p class="muted">
+      Pick a time. The system will automatically assign <strong>2 mentors</strong> who are available at that hour.
+      (Test site: data stored only in your browser.)
+    </p>
+
+    <div class="card">
+      <h2>Applicant Info</h2>
+      <div class="row gap wrap">
+        <div class="col">
+          <label class="label">Name</label>
+          <input id="applicantName" class="input" placeholder="First Last"/>
+        </div>
+        <div class="col">
+          <label class="label">Email</label>
+          <input id="applicantEmail" class="input" placeholder="name@byu.edu"/>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Available Time Slots</h2>
+      <p class="muted small">Shows hours where at least 2 mentors are available.</p>
+      <div id="slots" class="slots"></div>
+    </div>
+
+    <div class="card">
+      <h2>All Bookings (local)</h2>
+      <div id="allBookings" class="list"></div>
+    </div>
+  </main>
+
+  <script src="shared.js"></script>
+  <script src="applicant.js"></script>
+</body>
+</html>

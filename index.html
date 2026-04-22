@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Peer Mentor Interviews</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <main class="container">
+    <h1>Peer Mentor Interview Scheduler (Test)</h1>
+    <p class="muted">No logins, no passcodes — data stored locally in your browser (localStorage).</p>
+
+    <div class="card">
+      <h2>Choose a page</h2>
+      <div class="row gap">
+        <a class="btn" href="mentor.html">Mentor Availability</a>
+        <a class="btn" href="applicant.html">Applicant Booking</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Reset (local only)</h2>
+      <p class="muted">If you want to wipe everything for a fresh test run.</p>
+      <button id="resetBtn" class="btn danger">Clear all local data</button>
+    </div>
+
+    <footer class="muted small">
+      Tip: Use VS Code “Live Server” so pages refresh easily.
+    </footer>
+  </main>
+
+  <script src="shared.js"></script>
+  <script>
+    document.getElementById("resetBtn").addEventListener("click", () => {
+      if (confirm("Clear ALL localStorage data for this site?")) {
+        resetAllData();
+        alert("Cleared.");
+      }
+    });
+  </script>
+</body>
+</html>

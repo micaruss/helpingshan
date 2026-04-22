@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mentor Availability</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <main class="container">
+    <div class="topbar">
+      <a class="link" href="index.html">← Home</a>
+      <div class="spacer"></div>
+      <button id="clearMentorBtn" class="btn subtle">Clear this mentor</button>
+    </div>
+
+    <h1>Mentor Availability</h1>
+    <p class="muted">Select your name, then click hour blocks to toggle availability (Mon–Fri, 9–5).</p>
+
+    <div class="card">
+      <label class="label" for="mentorSelect">Mentor</label>
+      <div class="row gap">
+        <select id="mentorSelect" class="select"></select>
+        <button id="addMentorBtn" class="btn">+ Add mentor name</button>
+      </div>
+      <div id="addMentorArea" class="row gap hidden" style="margin-top:12px;">
+        <input id="newMentorName" class="input" placeholder="e.g., Natalie Smith"/>
+        <button id="saveNewMentorBtn" class="btn">Save</button>
+        <button id="cancelNewMentorBtn" class="btn subtle">Cancel</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Weekly Grid</h2>
+      <div id="grid" class="gridWrap"></div>
+      <div class="row gap" style="margin-top:12px;">
+        <button id="saveBtn" class="btn">Save availability</button>
+        <span id="status" class="muted"></span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Bookings (local)</h2>
+      <p class="muted">Shows bookings that include the selected mentor.</p>
+      <div id="bookingList" class="list"></div>
+    </div>
+  </main>
+
+  <script src="shared.js"></script>
+  <script src="mentor.js"></script>
+</body>
+</html>
